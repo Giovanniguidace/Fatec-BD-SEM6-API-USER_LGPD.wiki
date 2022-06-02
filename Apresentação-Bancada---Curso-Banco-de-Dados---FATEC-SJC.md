@@ -3,7 +3,7 @@
 
 ## Introdução
 
-![](https://user-images.githubusercontent.com/62898187/170998813-a48020bf-ca07-4c22-a202-95c3c0aad6dc.png) Olá, sou o Giovanni, tenho 28 anos, casado e pai de 2 filhos lindos. Estou me formando na graduação em Banco de Dados pela Fatec SJC, mas já formado em Técnico em Programação e Desenvolvimento de Sistemas, pelo IFSP Campus Caraguatatuba. Já trabalho na área, especificamente na área de infraestrutura de T.I. aproximadamente a 10 anos e atualmente trabalho como Engenheiro de Sistemas na PagSeguro PagBank, onde o foco é atuar com automações de sistemas, provisionamento de servidores, SysAdmin, monitoração utilizando Prometheus e Grafana, e mantendo saudáveis as ferramentas de Pub/Sub, como o RabbitMQ, Kafka e Sensedia, no qual meu time é responsável.
+![](https://user-images.githubusercontent.com/62898187/170998813-a48020bf-ca07-4c22-a202-95c3c0aad6dc.png) Olá, sou o Giovanni, tenho 28 anos, casado e pai de 2 filhos lindos. Estou me formando em graduação em Banco de Dados pela Fatec SJC, mas já formado em Técnico em Programação e Desenvolvimento de Sistemas, pelo IFSP Campus Caraguatatuba. Já trabalho na área, especificamente na área de infraestrutura de T.I. aproximadamente a 10 anos e atualmente trabalho como Engenheiro de Sistemas na PagSeguro PagBank, onde o foco é atuar com automações de sistemas, provisionamento de servidores, SysAdmin, monitoração utilizando Prometheus e Grafana, e mantendo saudáveis as ferramentas de Pub/Sub, como o RabbitMQ, Kafka e Sensedia, no qual meu time é responsável.
 
 ## Meus Projetos
 
