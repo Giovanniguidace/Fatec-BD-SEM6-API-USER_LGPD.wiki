@@ -282,9 +282,9 @@ De acordo com o planejamento do time, foram levantadas as seguintes entidades:
 
 ### Em 2022-1
 
-[GIT - API User LGPD - API 5](https://github.com/Giovanniguidace/Fatec-BD-SEM6-API-USER_LGPD)
+[GIT - API User LGPD - API 6](https://github.com/Giovanniguidace/Fatec-BD-SEM6-API-USER_LGPD)
 
-#### :orange_book: <b>Desafio do API 5º Semestre:</b>
+#### :orange_book: <b>Desafio do API 6º Semestre:</b>
 
 Implementar alternativas de solução decorrentes da implantação da LGPD.
 
