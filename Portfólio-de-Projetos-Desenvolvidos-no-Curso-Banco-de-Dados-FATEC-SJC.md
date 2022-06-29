@@ -1,4 +1,5 @@
 
+
 # Giovanni Guidace Marassi Tanuri
 
 ## Introdução
@@ -48,16 +49,11 @@ Com este valores coletados e os pontos inseridos no mapa, será possível visual
 
 #### Soft Skills
 
-* Proatividade: Durante o projeto tentei dar meu máximo na conclusão de atividades e ainda auxiliar outros integrantes;
-* Coletividade: Trabalhei em equipe e decisões sempre foram tomadas pelo grupo;
-* Solução de problemas: Durante o projeto tivemos vários problemas, não só técnicos mas interpessoal;
-* Comunicação: Utilizamos slack, whats app para manter comunicação a todo momento;
-* Gestão de Tempo: O tempo teve que ser bem administrado, pois além do projeto ter uma dificuldade considerável, precisávamos entregar trabalhos e atividades de outras matérias;
-* Flexibilidade e adaptabilidade: Várias vezes durante o projeto precisamos realizamos algumas mudanças que eram impactantes e alteravam o destino do projeto. Devido à isto, estive apto a ser flexível e me adaptava a qualquer mudança;
-* Lidar com pressão: Todas as sprints possuiam datas de entregas e com isso éramos pressionados para entregar rápido e com qualidade;
-* Trabalho em equipe: Tivemos um ótimo trabalho em equipe, onde pudemos decidir em conjunto cada passo que iríamos dar;
-* Suportar críticas: Sempre entendi todas as críticas vindas dos professores e clientes que avaliaram a API, pois aé com a crítica que percebemos  onde devemos melhorar;
 
+* Comunicação: Utilizamos slack, whats app para manter comunicação a todo momento. Essas ferramentas foram discutidas em grupo;
+* Trabalho em equipe: Tivemos um ótimo trabalho em equipe, onde pudemos decidir em conjunto cada passo que iríamos dar;
+* Coletividade: Tivemos muitas lições com o uso do SCRUM e a escolha em grupo para a parte de tecnologias e métodos foram de muito aprendizado;
+* Lidar com Nervosismo: Como era a primeira API, todas as apresentações, e ainda presenciais, nos deixava com um certo nervosismo. Mas foi melhorando ao longo do desenvolvimento do projeto;
 
 
 ### Em 2020-1
@@ -107,14 +103,10 @@ Para equipes que trabalham em múltiplos projetos e tarefas, que estão insatisf
 
 #### Soft Skills
 * Proatividade: Durante o projeto tentei dar meu máximo na conclusão de atividades e ainda auxiliar outros integrantes;
-* Coletividade: Trabalhei em equipe e decisões sempre foram tomadas pelo grupo;
-* Solução de problemas: Durante o projeto tivemos vários problemas, não só técnicos mas interpessoal;
-* Comunicação: Utilizamos slack, whats app para manter comunicação a todo momento;
-* Gestão de Tempo: O tempo teve que ser bem administrado, pois além do projeto ter uma dificuldade considerável, precisávamos entregar trabalhos e atividades de outras matérias;
-* Flexibilidade e adaptabilidade: Várias vezes durante o projeto precisamos realizamos algumas mudanças que eram impactantes e alteravam o destino do projeto. Devido à isto, estive apto a ser flexível e me adaptava a qualquer mudança;
-* Lidar com pressão: Todas as sprints possuiam datas de entregas e com isso éramos pressionados para entregar rápido e com qualidade;
-* Trabalho em equipe: Tivemos um ótimo trabalho em equipe, onde pudemos decidir em conjunto cada passo que iríamos dar;
-* Suportar críticas: Sempre entendi todas as críticas vindas dos professores e clientes que avaliaram a API, pois aé com a crítica que percebemos  onde devemos melhorar;
+* Decidisão em conjunto: Decidimos em conjunto quais ferramentas e tecnologias íamos utilizar no projeto;
+* Flexibilidade: Algumas tecnologias foram alteradas durante o projeto, pois houveram algumas necessidades distintas das do início. Mas não atrapalhou o desenvolvimento do projeto;
+* Gestão de Tempo: Neste projeto alguns integrantes não estavam contribuindo com as entregas, e por isso, para que o projeto não tivesse impacto nas datas, acabei assumindo algumas partes, onde acabou ocupando mais o meu tempo e tive que me programar;
+
 
 ### Em 2020-2
 
@@ -160,15 +152,10 @@ A aplicação possui um cadastro de pessoa física e jurídica, e, com o cpf ou 
 
 
 #### Soft Skills
-* Proatividade: Durante o projeto tentei dar meu máximo na conclusão de atividades e ainda auxiliar outros integrantes;
-* Coletividade: Trabalhei em equipe e decisões sempre foram tomadas pelo grupo;
-* Solução de problemas: Durante o projeto tivemos vários problemas, não só técnicos mas interpessoal;
-* Comunicação: Utilizamos slack, whats app para manter comunicação a todo momento;
-* Gestão de Tempo: O tempo teve que ser bem administrado, pois além do projeto ter uma dificuldade considerável, precisávamos entregar trabalhos e atividades de outras matérias;
-* Flexibilidade e adaptabilidade: Várias vezes durante o projeto precisamos realizamos algumas mudanças que eram impactantes e alteravam o destino do projeto. Devido à isto, estive apto a ser flexível e me adaptava a qualquer mudança;
-* Lidar com pressão: Todas as sprints possuiam datas de entregas e com isso éramos pressionados para entregar rápido e com qualidade;
-* Trabalho em equipe: Tivemos um ótimo trabalho em equipe, onde pudemos decidir em conjunto cada passo que iríamos dar;
-* Suportar críticas: Sempre entendi todas as críticas vindas dos professores e clientes que avaliaram a API, pois aé com a crítica que percebemos  onde devemos melhorar;
+* Comunicação: Tivemos discussões sobre qual ferramentas de comunicação iriamos utilizar e por fim, acabamos escolhendo o Discord;
+* Decidir como Scrum Master: Este ponto foi bem importante para o desenrolar do projeto, pois eu nunca havia sido scrum master e a experiência foi incrivel. Tive várias oportunidades de tomar decisões para o time e com o time;
+* Organização de tarefas: Como Scrum Master, era responsável pela organização de tarefas, story's, Daily's e etc... 
+
 
 ### Em 2021-1
 [GIT - Nemo API - API 4](https://github.com/Giovanniguidace/Fatec-BD-SEM4-API-NEMO_API)
@@ -206,15 +193,9 @@ Com o intuito de gastar um menor tempo na seleção de currículos, a aplicaçã
 * Aprendizado em testes e deploys utilizando CI/CD;
 
 #### Soft Skills
-* Proatividade: Durante o projeto tentei dar meu máximo na conclusão de atividades e ainda auxiliar outros integrantes;
-* Coletividade: Trabalhei em equipe e decisões sempre foram tomadas pelo grupo;
-* Solução de problemas: Durante o projeto tivemos vários problemas, não só técnicos mas interpessoal;
-* Comunicação: Utilizamos slack, whats app para manter comunicação a todo momento;
-* Gestão de Tempo: O tempo teve que ser bem administrado, pois além do projeto ter uma dificuldade considerável, precisávamos entregar trabalhos e atividades de outras matérias;
 * Flexibilidade e adaptabilidade: Várias vezes durante o projeto precisamos realizamos algumas mudanças que eram impactantes e alteravam o destino do projeto. Devido à isto, estive apto a ser flexível e me adaptava a qualquer mudança;
-* Lidar com pressão: Todas as sprints possuiam datas de entregas e com isso éramos pressionados para entregar rápido e com qualidade;
 * Trabalho em equipe: Tivemos um ótimo trabalho em equipe, onde pudemos decidir em conjunto cada passo que iríamos dar;
-* Suportar críticas: Sempre entendi todas as críticas vindas dos professores e clientes que avaliaram a API, pois aé com a crítica que percebemos  onde devemos melhorar;
+* Suportar críticas: Sempre entendi todas as críticas vindas dos professores e clientes que avaliaram a API, pois é com a crítica que percebemos  onde devemos melhorar;
 
 ### Em 2021-2
 
@@ -269,16 +250,10 @@ De acordo com o planejamento do time, foram levantadas as seguintes entidades:
 * Aprendizado em tasks Schedules em Python;
 
 #### Soft Skills
-* Proatividade: Durante o projeto tentei dar meu máximo na conclusão de atividades e ainda auxiliar outros integrantes;
-* Coletividade: Trabalhei em equipe e decisões sempre foram tomadas pelo grupo;
+
 * Solução de problemas: Durante o projeto tivemos vários problemas, não só técnicos mas interpessoal;
 * Comunicação: Utilizamos slack, whats app para manter comunicação a todo momento;
-* Gestão de Tempo: O tempo teve que ser bem administrado, pois além do projeto ter uma dificuldade considerável, precisávamos entregar trabalhos e atividades de outras matérias;
-* Flexibilidade e adaptabilidade: Várias vezes durante o projeto precisamos realizamos algumas mudanças que eram impactantes e alteravam o destino do projeto. Devido à isto, estive apto a ser flexível e me adaptava a qualquer mudança;
-* Lidar com pressão: Todas as sprints possuiam datas de entregas e com isso éramos pressionados para entregar rápido e com qualidade;
-* Trabalho em equipe: Tivemos um ótimo trabalho em equipe, onde pudemos decidir em conjunto cada passo que iríamos dar;
-* Suportar críticas: Sempre entendi todas as críticas vindas dos professores e clientes que avaliaram a API, pois aé com a crítica que percebemos  onde devemos melhorar;
-
+* Autodidata: Neste projeto foi necessário ser autodidata para aprender algumas ferramentas diferentes e formas diferentes de aplicar o ETL em projetos;
 
 ### Em 2022-1
 
@@ -333,15 +308,9 @@ O objetivo da aplicação é atender a LGPD nos quesitos abaixo:
 * Documentação da API com Swagger; 
 
 #### Soft Skills
-* Proatividade: Durante o projeto tentei dar meu máximo na conclusão de atividades e ainda auxiliar outros integrantes;
-* Coletividade: Trabalhei em equipe e decisões sempre foram tomadas pelo grupo;
-* Solução de problemas: Durante o projeto tivemos vários problemas, não só técnicos mas interpessoal;
-* Comunicação: Utilizamos slack, whats app para manter comunicação a todo momento;
-* Gestão de Tempo: O tempo teve que ser bem administrado, pois além do projeto ter uma dificuldade considerável, precisávamos entregar trabalhos e atividades de outras matérias;
-* Flexibilidade e adaptabilidade: Várias vezes durante o projeto precisamos realizamos algumas mudanças que eram impactantes e alteravam o destino do projeto. Devido à isto, estive apto a ser flexível e me adaptava a qualquer mudança;
-* Lidar com pressão: Todas as sprints possuiam datas de entregas e com isso éramos pressionados para entregar rápido e com qualidade;
-* Trabalho em equipe: Tivemos um ótimo trabalho em equipe, onde pudemos decidir em conjunto cada passo que iríamos dar;
-* Suportar críticas: Sempre entendi todas as críticas vindas dos professores e clientes que avaliaram a API, pois aé com a crítica que percebemos  onde devemos melhorar;
+
+* Autonomia: Como era um projeto só meu, tive autonomia para escolher ferramentas e métodos de implementação;
+
 
 ## Meus Principais Conhecimentos
 
