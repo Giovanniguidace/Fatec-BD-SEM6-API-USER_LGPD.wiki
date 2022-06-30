@@ -6,6 +6,10 @@
 
 ![](https://user-images.githubusercontent.com/62898187/170998813-a48020bf-ca07-4c22-a202-95c3c0aad6dc.png) Olá, sou o Giovanni, tenho 28 anos, casado e pai de 2 filhos lindos. Estou me formando em graduação em Banco de Dados pela Fatec SJC, mas já formado em Técnico em Programação e Desenvolvimento de Sistemas, pelo IFSP Campus Caraguatatuba. Já trabalho na área, especificamente na área de infraestrutura de T.I. aproximadamente a 10 anos e atualmente trabalho como Engenheiro de Sistemas na PagSeguro PagBank, onde o foco é atuar com automações de sistemas, provisionamento de servidores, SysAdmin, monitoração utilizando Prometheus e Grafana, e mantendo saudáveis as ferramentas de Pub/Sub, como o RabbitMQ, Kafka e Sensedia, no qual meu time é responsável.
 
+## Apresentação Final
+
+https://drive.google.com/file/d/1yXuT2EPotdtfJfC_hl17BMWX76Ah_epv/view?usp=sharing
+
 ## Meus Projetos
 
 ### Em 2019-2
@@ -103,7 +107,7 @@ Para equipes que trabalham em múltiplos projetos e tarefas, que estão insatisf
 
 #### Soft Skills
 * Proatividade: Durante o projeto tentei dar meu máximo na conclusão de atividades e ainda auxiliar outros integrantes;
-* Decidisão em conjunto: Decidimos em conjunto quais ferramentas e tecnologias íamos utilizar no projeto;
+* Decisão em conjunto: Decidimos em conjunto quais ferramentas e tecnologias íamos utilizar no projeto;
 * Flexibilidade: Algumas tecnologias foram alteradas durante o projeto, pois houveram algumas necessidades distintas das do início. Mas não atrapalhou o desenvolvimento do projeto;
 * Gestão de Tempo: Neste projeto alguns integrantes não estavam contribuindo com as entregas, e por isso, para que o projeto não tivesse impacto nas datas, acabei assumindo algumas partes, onde acabou ocupando mais o meu tempo e tive que me programar;
 
